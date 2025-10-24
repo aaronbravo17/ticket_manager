@@ -1,0 +1,15 @@
+.idea/
+
+venv/
+.venv/
+env/
+ENV/
+
+
+*.pyc
+
+
+ticket-manager-front/node_modules/
+ticket-manager-front/.idea/
+ticket-manager-back/.idea/
+ticket-manager-back/.venv/
